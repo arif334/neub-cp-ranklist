@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-02 19:06:58",
+    "last_updated": "2026-12-03 22:46:33",
     "total_coders": 24
   },
   "data": [
@@ -25,6 +25,17 @@
       "atcoder_handle": "das_akash",
       "atc_color": "gray",
       "score": 71.575
+    },
+    {
+      "id": "Faculty",
+      "name": "Arif Ahmad",
+      "cf_handle": "Punter",
+      "cf_color": "gray",
+      "cc_handle": "arif334",
+      "cc_color": "gray",
+      "atcoder_handle": "arif334",
+      "atc_color": "gray",
+      "score": 47.25416666666666
     },
     {
       "id": "0562220005101039",
@@ -58,17 +69,6 @@
       "atcoder_handle": "olyahmed_680",
       "atc_color": "gray",
       "score": 28.933333333333334
-    },
-    {
-      "id": "Faculty",
-      "name": "Arif Ahmad",
-      "cf_handle": "Punter",
-      "cf_color": "gray",
-      "cc_handle": "arif334",
-      "cc_color": "gray",
-      "atcoder_handle": "arif334",
-      "atc_color": "gray",
-      "score": 25.166666666666668
     },
     {
       "id": "0562320005101062",
