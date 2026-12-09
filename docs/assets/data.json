@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-08 08:59:02",
+    "last_updated": "2026-12-09 08:30:45",
     "total_coders": 24
   },
   "data": [
@@ -60,17 +60,6 @@
       "score": 28.933333333333334
     },
     {
-      "id": "0562320005101062",
-      "name": "Mahedi Hasan Anik",
-      "cf_handle": "A_Dead_Man",
-      "cf_color": "gray",
-      "cc_handle": "mahedianik2",
-      "cc_color": "gray",
-      "atcoder_handle": "mahedi_02",
-      "atc_color": "#804000",
-      "score": 22.253846153846155
-    },
-    {
       "id": "Faculty",
       "name": "Arif Ahmad",
       "cf_handle": "Punter",
@@ -79,7 +68,18 @@
       "cc_color": "gray",
       "atcoder_handle": "arif334",
       "atc_color": "gray",
-      "score": 22.0875
+      "score": 22.36875
+    },
+    {
+      "id": "0562320005101062",
+      "name": "Mahedi Hasan Anik",
+      "cf_handle": "A_Dead_Man",
+      "cf_color": "gray",
+      "cc_handle": "mahedianik2",
+      "cc_color": "gray",
+      "atcoder_handle": "mahedi_02",
+      "atc_color": "#804000",
+      "score": 22.23076923076923
     },
     {
       "id": "05624205101037",
