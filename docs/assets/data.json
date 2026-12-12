@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-11 12:45:39",
+    "last_updated": "2026-12-12 12:56:17",
     "total_coders": 24
   },
   "data": [
@@ -24,7 +24,7 @@
       "cc_color": "gray",
       "atcoder_handle": "das_akash",
       "atc_color": "gray",
-      "score": 71.575
+      "score": 70.90833333333333
     },
     {
       "id": "0562220005101039",
@@ -35,7 +35,7 @@
       "cc_color": "green",
       "atcoder_handle": "Ph4ntomphoton",
       "atc_color": "gray",
-      "score": 36.56666666666666
+      "score": 40.0
     },
     {
       "id": "05624205101062",
