@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-13 10:45:08",
+    "last_updated": "2026-12-14 11:31:09",
     "total_coders": 24
   },
   "data": [
@@ -38,17 +38,6 @@
       "score": 40.0
     },
     {
-      "id": "05624205101062",
-      "name": "Hridoy Paul",
-      "cf_handle": "iamhridoy18",
-      "cf_color": "gray",
-      "cc_handle": "bytequest18",
-      "cc_color": "gray",
-      "atcoder_handle": "ByteQuest",
-      "atc_color": "gray",
-      "score": 31.1
-    },
-    {
       "id": "0562410005101017",
       "name": "Oly Ahmed",
       "cf_handle": "olyahmed_680",
@@ -68,7 +57,7 @@
       "cc_color": "gray",
       "atcoder_handle": "mahedi_02",
       "atc_color": "#804000",
-      "score": 22.253846153846155
+      "score": 22.323076923076925
     },
     {
       "id": "Faculty",
@@ -243,6 +232,17 @@
       "cc_handle": "lubnayesmin",
       "cc_color": "gray",
       "atcoder_handle": "LubnaYesmin",
+      "atc_color": "gray",
+      "score": 2.0
+    },
+    {
+      "id": "05624205101062",
+      "name": "Hridoy Paul",
+      "cf_handle": "iamhridoy18",
+      "cf_color": "gray",
+      "cc_handle": "bytequest18",
+      "cc_color": "gray",
+      "atcoder_handle": "ByteQuest",
       "atc_color": "gray",
       "score": 2.0
     },
