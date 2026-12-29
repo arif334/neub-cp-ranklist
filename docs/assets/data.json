@@ -1,20 +1,9 @@
 {
   "meta": {
-    "last_updated": "2026-12-28 03:52:17",
+    "last_updated": "2026-12-29 05:15:49",
     "total_coders": 24
   },
   "data": [
-    {
-      "id": "05624205101055",
-      "name": "Md Ajharul Islam",
-      "cf_handle": "saklan",
-      "cf_color": "gray",
-      "cc_handle": "saklan",
-      "cc_color": "gray",
-      "atcoder_handle": "saklan",
-      "atc_color": "gray",
-      "score": 52.233333333333334
-    },
     {
       "id": "05624205101051",
       "name": "Prodipta Shakar Das Akash",
@@ -58,6 +47,17 @@
       "atcoder_handle": "Ph4ntomphoton",
       "atc_color": "gray",
       "score": 40.0
+    },
+    {
+      "id": "05624205101055",
+      "name": "Md Ajharul Islam",
+      "cf_handle": "saklan",
+      "cf_color": "gray",
+      "cc_handle": "saklan",
+      "cc_color": "gray",
+      "atcoder_handle": "saklan",
+      "atc_color": "gray",
+      "score": 14.0
     },
     {
       "id": "0562320005101062",
