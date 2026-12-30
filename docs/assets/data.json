@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-29 05:15:49",
+    "last_updated": "2026-12-30 04:06:09",
     "total_coders": 24
   },
   "data": [
@@ -27,6 +27,17 @@
       "score": 44.15833333333333
     },
     {
+      "id": "0562410005101034",
+      "name": "Md. Murad Ahmed Tahmim",
+      "cf_handle": "BitwiseBrain_",
+      "cf_color": "gray",
+      "cc_handle": "murad_neub",
+      "cc_color": "gray",
+      "atcoder_handle": "MURAD_NEUB",
+      "atc_color": "gray",
+      "score": 41.16666666666667
+    },
+    {
       "id": "190303020014",
       "name": "Md Shuhan Miah",
       "cf_handle": "shuhan_ahmed",
@@ -46,7 +57,18 @@
       "cc_color": "green",
       "atcoder_handle": "Ph4ntomphoton",
       "atc_color": "gray",
-      "score": 40.0
+      "score": 40.86666666666667
+    },
+    {
+      "id": "05624205101026",
+      "name": "Tajmin Akter",
+      "cf_handle": "aestro01",
+      "cf_color": "gray",
+      "cc_handle": "aestro01",
+      "cc_color": "gray",
+      "atcoder_handle": "aestro01",
+      "atc_color": "gray",
+      "score": 31.133333333333333
     },
     {
       "id": "05624205101055",
@@ -111,17 +133,6 @@
       "cc_handle": "tajwone_17",
       "cc_color": "green",
       "atcoder_handle": "tajwone17",
-      "atc_color": "gray",
-      "score": 11.0
-    },
-    {
-      "id": "0562410005101034",
-      "name": "Md. Murad Ahmed Tahmim",
-      "cf_handle": "BitwiseBrain_",
-      "cf_color": "gray",
-      "cc_handle": "murad_neub",
-      "cc_color": "gray",
-      "atcoder_handle": "MURAD_NEUB",
       "atc_color": "gray",
       "score": 11.0
     },
@@ -201,17 +212,6 @@
       "atcoder_handle": "olyahmed_680",
       "atc_color": "gray",
       "score": 6.0
-    },
-    {
-      "id": "05624205101026",
-      "name": "Tajmin Akter",
-      "cf_handle": "aestro01",
-      "cf_color": "gray",
-      "cc_handle": "aestro01",
-      "cc_color": "gray",
-      "atcoder_handle": "aestro01",
-      "atc_color": "gray",
-      "score": 5.0
     },
     {
       "id": "0562220005101016",
