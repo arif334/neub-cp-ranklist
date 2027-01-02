@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2027-01-01 04:36:03",
+    "last_updated": "2027-01-02 04:00:28",
     "total_coders": 24
   },
   "data": [
@@ -13,18 +13,7 @@
       "cc_color": "gray",
       "atcoder_handle": "MURAD_NEUB",
       "atc_color": "gray",
-      "score": 64.77291666666667
-    },
-    {
-      "id": "Faculty",
-      "name": "Arif Ahmad",
-      "cf_handle": "Punter",
-      "cf_color": "gray",
-      "cc_handle": "arif334",
-      "cc_color": "gray",
-      "atcoder_handle": "arif334",
-      "atc_color": "gray",
-      "score": 44.15833333333333
+      "score": 41.16666666666667
     },
     {
       "id": "190303020014",
@@ -60,15 +49,15 @@
       "score": 31.133333333333333
     },
     {
-      "id": "05624205101062",
-      "name": "Hridoy Paul",
-      "cf_handle": "iamhridoy18",
+      "id": "Faculty",
+      "name": "Arif Ahmad",
+      "cf_handle": "Punter",
       "cf_color": "gray",
-      "cc_handle": "bytequest18",
+      "cc_handle": "arif334",
       "cc_color": "gray",
-      "atcoder_handle": "ByteQuest",
+      "atcoder_handle": "arif334",
       "atc_color": "gray",
-      "score": 19.23125
+      "score": 22.033333333333335
     },
     {
       "id": "05624205101055",
@@ -243,6 +232,17 @@
       "cc_handle": "lubnayesmin",
       "cc_color": "gray",
       "atcoder_handle": "LubnaYesmin",
+      "atc_color": "gray",
+      "score": 2.0
+    },
+    {
+      "id": "05624205101062",
+      "name": "Hridoy Paul",
+      "cf_handle": "iamhridoy18",
+      "cf_color": "gray",
+      "cc_handle": "bytequest18",
+      "cc_color": "gray",
+      "atcoder_handle": "ByteQuest",
       "atc_color": "gray",
       "score": 2.0
     },
